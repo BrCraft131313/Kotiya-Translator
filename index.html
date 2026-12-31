@@ -124,7 +124,7 @@
       "no one": "Lajxad",
       "hey": "Wahay",
       "oh": "Hao",
-      "we": "Maz",:
+      "we": "Maz",
       "how": "Kafaş",
       "if": "Lawa",
       
@@ -211,6 +211,7 @@
       "orange": "Prantga",
       "pizza": "Paza",
       "banana": "Majeh",
+      "sandwich": "Zakos",
 
       // School & Education
       "paper": "Lawjx",
@@ -296,20 +297,17 @@
       // Actions
       "like": "Qanuni",
 
-      //Others
+      // Others
       "ok": "Qai",
       "brother": "Xaxa",
       "big": "Kabr",
       "middle": "Nas",
-      "father": "Ba",
-      "mother": "Baya",
       "fuck": "Paka",
       "sister": "Xaya",
       "nut": "Fargac",
       "nuts": "Fargacaz",
       "almonds": "Fargac Lawz",
-      "guide": "Arşad",
-      
+      "guide": "Arşad"
     };
 
     function translateToKotiya() {
@@ -322,7 +320,6 @@
       const words = input.split(/\s+/);
 
       const translatedWords = words.map(word => {
-
         const cleanWord = word.toLowerCase().replace(/[.,\/#!$%\^&\*;:{}=\-_`~()]/g, "");
         
         if (kotiyaDictionary[cleanWord]) {
@@ -337,5 +334,4 @@
   </script>
 
 </body>
-  </html>
-  
+</html>
